@@ -7,7 +7,7 @@
 
 maven.buildMavenPackage (finalAttrs: {
   pname = "brotli-dec";
-  version = "1.2.1-unstable-2026-11-20";
+  version = "1.2.1-unstable-2026-11-25";
 
   __structuredAttrs = true;
   strictDeps = true;
@@ -15,8 +15,8 @@ maven.buildMavenPackage (finalAttrs: {
   src = fetchFromGitHub {
     owner = "google";
     repo = "brotli";
-    rev = "fed075f48eaffa447243a8e0452a88b103506118";
-    hash = "sha256-4a7mL10IT7rnUousOu5iWddUvkwL6bJHKMjleBArLao=";
+    rev = "717514a67b3f8abf53365d4471a102a60fff8ef5";
+    hash = "sha256-lDDy0qhEplNyLcn395gh/n3kgT7hILdmsLlSp9HZ7cA=";
     # Workaround for incorrect .gitattributes
     leaveDotGit = true;
   };
